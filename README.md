@@ -24,6 +24,7 @@ Files are named by provider: `providers/<provider>.<ext>`. A sub-service with it
 | Airtable | `airtable.svg`, `airtable.png` (512 x 512) |
 | Atlassian | `atlassian.svg`, `atlassian/project_management.svg` |
 | Calendly | `calendly.svg` |
+| Cloudflare | `cloudflare.svg` |
 | Dropbox | `dropbox.svg` |
 | GitHub | `github.svg`, `github-dark.svg` |
 | Gmail | `gmail.svg`, `gmail.webp` (1280 x 1019), `Gmail_icon_(2026).svg.webp` (a WebP file, byte-identical to `gmail.webp`) |
