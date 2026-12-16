@@ -37,6 +37,7 @@ Files are named by provider: `providers/<provider>.<ext>`. A sub-service with it
 | Salesforce | `salesforce.svg` |
 | Slack | `slack.svg` |
 | Stripe | `stripe.svg` |
+| WordPress | `wordpress.svg` |
 | Zoom | `zoom.svg` |
 
 ## Using these files
