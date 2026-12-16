@@ -32,6 +32,7 @@ Files are named by provider: `providers/<provider>.<ext>`. A sub-service with it
 | Higgsfield | `higgsfield.svg` |
 | HubSpot | `hubspot.svg` |
 | Linear | `linear.svg`, `linear-dark.svg` |
+| Mailchimp | `mailchimp.svg` |
 | Microsoft | `microsoft.svg`, `microsoft/calendar.svg`, `microsoft/calendar.png` (512 x 512), `microsoft/email.svg`, `microsoft/email.png` (512 x 512), `microsoft/file_storage.svg`, `microsoft/messaging.svg` |
 | Notion | `notion.svg` |
 | Salesforce | `salesforce.svg` |
